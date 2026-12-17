@@ -13,7 +13,6 @@ html{background:var(--bg);scroll-padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;background:var(--bg);color:#f3f1f5;font:14px 'Space Grotesk',system-ui,sans-serif;overflow-x:hidden}
 .app{position:relative;z-index:2;padding:14px 14px 16px;display:flex;flex-direction:column;gap:10px;min-height:100svh;pointer-events:none}.app a,.app button{pointer-events:auto}header,.card,footer{position:relative;z-index:3}
 header{text-align:center;display:grid;gap:10px;justify-items:center;padding-top:8px}
-.badge{font:600 11px 'JetBrains Mono',monospace;letter-spacing:.08em;color:#ffb3a8;border:1px solid #8c2323;border-radius:99px;padding:5px 14px;background:rgba(255,40,40,.08)}
 h1{margin:0;font-weight:700;font-size:clamp(22px,6vw,30px);letter-spacing:.02em}
 #stage{position:fixed;inset:0;z-index:0;touch-action:none;cursor:crosshair;pointer-events:auto}
 #stage canvas{position:absolute;left:50%;top:0;transform:translateX(-50%)}
@@ -112,7 +111,7 @@ window.__intro=new Promise(function(res){
 });
 </script>
 <main class="app">
-  <header><span class="badge">PURE PYTHON ASCII · LIVE WALLPAPER</span><h1>CRIMSON EYE</h1></header>
+  <header><h1>CRIMSON EYE</h1></header>
   <div id="stage"><canvas id="gl"></canvas><canvas id="cv"></canvas><div class="vig"></div><button id="re" type="button">↻ replay</button></div>
   <aside class="steps" id="steps"><b>AWAKENING</b><ol><li><i></i><span><em>STEP 1</em>Crimson<small>eye opens</small></span></li><li><i></i><span><em>STEP 2</em>Stage II<small>shockwave awakens</small></span></li><li><i></i><span><em>STEP 3</em>Stage III<small>tomoe spin</small></span></li><li><i></i><span><em>STEP 4</em>Stage IV<small>third tomoe</small></span></li><li><i></i><span><em>STEP 5</em>Eclipse<small>pinwheel + blood</small></span></li></ol><p id="sp"></p></aside>
   <footer><strong id="fn" aria-label="PARMAR HETVIK"></strong>
